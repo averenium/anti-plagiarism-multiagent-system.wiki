@@ -6,3 +6,4 @@
 - [Пояснительная записка](https://github.com/evgenles/anti-plagiarism-multiagent-system/wiki/Пояснювальна-записка-(ПЗ))
 - Техническое задание
 - Рабочий проект
+- [Описание программы](https://github.com/evgenles/anti-plagiarism-multiagent-system/wiki/%D0%9E%D0%BF%D0%B8%D1%81-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8)
